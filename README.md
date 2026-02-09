@@ -18,39 +18,13 @@
 
 ## 🛠️ Tech Stack
 
-### Frontend
-- React
-- Next.js
-- TypeScript
-- Zustand
-- React Query
-- Chakra UI
-- Material UI
-- Tailwind / UnoCSS
+### 👨‍💻 Main Technologies
 
-### Backend
-- Node.js
-- NestJS
-- Express
-- Prisma ORM
-- REST APIs
-- Microservices (learning & improving)
+[![My Skills](https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,nestjs,express,postgres,mongodb,docker,aws,azure,git,github,figma)](https://skillicons.dev)
 
-### Database & Infra
-- PostgreSQL
-- MongoDB
-- Docker
-- CI/CD
-- GitHub Actions
-- AWS / Azure
+### ⚙️ Tools & Libraries
 
-### Testing & Quality
-- Jest
-- Cypress
-- Clean Code
-- Design Patterns
-
----
+[![My Skills](https://skillicons.dev/icons?i=tailwind,materialui,prisma,jest,cypress,vite)](https://skillicons.dev)
 
 ## 🚀 Featured Projects
 
